@@ -1,0 +1,24 @@
+body{
+    margin: auto;
+    text-align: center;
+}
+div{
+    height: 25rem;
+    width: 50%;
+    box-shadow: 0 0.5rem 0.8rem 0.5rem #d9b3b3;
+    margin: 1rem auto;
+}
+button{
+    padding: 0.3rem 0.6rem;
+    background-color: #00ffdb42;
+    color: blue;
+    border-radius: 2rem;
+    height: 6.1rem;
+  width: 27.1rem;
+  font-size: 2.1rem;
+  transition: all 0.5s;
+}
+button:hover{
+    box-shadow: 0 0.2rem 0.8rem 0.2rem #344f67;
+}
+
